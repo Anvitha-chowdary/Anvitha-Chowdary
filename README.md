@@ -39,11 +39,17 @@ Projects: High Cloud Airlines and Hospitality Analytics
 🛠️ Technical Skills
 
 Programming   - Python, R (Basics)
+
 Database      - SQL, MySQL
+
 Visualization - Power BI, Tableau
+
 Spreadsheet   - Microsoft Excel
+
 Data Science  - Statistics, EDA, K-Means
+
 Other         - Streamlit, Data Cleaning
+
 
 🚀 Featured Projects
 
